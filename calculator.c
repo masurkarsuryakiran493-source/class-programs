@@ -1,9 +1,9 @@
 #include<stdio.h>
 int main()
 {
-  int num1,num2;
-  int choice;
-  int result;
+int num1,num2;
+int choice;
+int result;
 
 printf("enter the first number:");
 scanf("%d",&num1);
